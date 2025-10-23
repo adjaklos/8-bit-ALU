@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.sim/sim_1/synth/func/xsim/mux21_tb_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux21
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sim_1/new/mux21_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux21_tb

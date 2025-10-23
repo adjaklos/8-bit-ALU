@@ -1,0 +1,16 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sources_1/new/alu8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu8
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sources_1/new/arithBlock.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module arithBlock
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sources_1/new/bitSlice.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bitSlice
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sources_1/new/full_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sources_1/new/logicBlock.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module logicBlock
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sources_1/new/mux21.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux21
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sources_1/new/mux41.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux41
+INFO: [VRFC 10-2263] Analyzing Verilog file "T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.srcs/sim_1/new/alu8_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu8_tb

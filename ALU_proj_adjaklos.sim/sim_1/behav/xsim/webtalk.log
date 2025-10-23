@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Webtalk v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Oct  1 19:37:05 2025
+# Process ID: 3504
+# Current directory: T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.sim/sim_1/behav/xsim/xsim.dir/alu8_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.sim/sim_1/behav/xsim/xsim.dir/alu8_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Wed Oct  1 19:37:06 2025...

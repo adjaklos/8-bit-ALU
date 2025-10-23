@@ -1,0 +1,7 @@
+Running: xsim.dir/mux21_tb_func_synth/xsimk.exe -simmode gui -wdb mux21_tb_func_synth.wdb -simrunnum 0 -socket 51303
+Design successfully loaded
+Design Loading Memory Usage: 8412 KB (Peak: 8412 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 9096 KB (Peak: 9096 KB)
+Simulation CPU Usage: 61 ms

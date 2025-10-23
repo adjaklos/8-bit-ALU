@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Oct  1 20:44:11 2025
+# Process ID: 2632
+# Current directory: T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.runs/impl_1
+# Command line: vivado.exe -log alu8_hw.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source alu8_hw.tcl -notrace
+# Log file: T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.runs/impl_1/alu8_hw.vdi
+# Journal file: T:/courses/ECE/331/Sections/008/Students/adjaklos/ALU_proj_adjaklos/ALU_proj_adjaklos.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source alu8_hw.tcl -notrace

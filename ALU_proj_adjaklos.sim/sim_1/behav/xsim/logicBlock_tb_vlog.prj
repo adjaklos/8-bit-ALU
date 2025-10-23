@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../ALU_proj_adjaklos.srcs/sources_1/new/logicBlock.v" \
+"../../../../ALU_proj_adjaklos.srcs/sources_1/new/mux21.v" \
+"../../../../ALU_proj_adjaklos.srcs/sources_1/new/mux41.v" \
+"../../../../ALU_proj_adjaklos.srcs/sim_1/new/logicBlock_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
